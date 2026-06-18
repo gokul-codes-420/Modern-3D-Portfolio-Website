@@ -8,6 +8,9 @@ A stunning 3D portfolio application built to showcase modern web development ski
 
 ## Technologies Used
 
+<img width="2528" height="1362" alt="image" src="https://github.com/user-attachments/assets/881bcdb5-f4ee-4c72-bc9e-813b8936bb2b" />
+
+
 - React (Vite)
 - 3D features (WebGL)
 - Modern CSS styling
