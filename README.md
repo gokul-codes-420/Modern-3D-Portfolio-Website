@@ -15,6 +15,9 @@ A stunning 3D portfolio application built to showcase modern web development ski
 - 3D features (WebGL)
 - Modern CSS styling
 
+- <img width="2530" height="1362" alt="image" src="https://github.com/user-attachments/assets/c6f7f4d7-de23-48e5-ba15-50d9193ed99f" />
+
+
 ## Getting Started
 
 1. Clone the repository
