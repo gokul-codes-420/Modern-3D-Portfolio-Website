@@ -4,7 +4,7 @@ A stunning 3D portfolio application built to showcase modern web development ski
 
 ## Live Demo
 
-🖥️ **[Click here to view the live project!](https://3d-web-main.vercel.app)**
+🖥️ **[Click here to view the live project!](https://moncy-3d-portfolio.vercel.app/)**
 
 ## Technologies Used
 
